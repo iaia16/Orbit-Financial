@@ -59,9 +59,11 @@ private static final String PASS = "postgres";
 ### 3. Running the App
 **Via IDE:** Open the project in IntelliJ IDEA or Eclipse, let Maven resolve dependencies, and run Main.java.
 
-**Via Terminal:**  ```bash
-    mvn clean javafx:run
-    ```
+**Via Terminal:** Run the following Maven command:
+
+```bash
+mvn clean javafx:run
+```
 ---
 
 ## User Manual
